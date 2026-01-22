@@ -1,0 +1,3 @@
+repository "test2@kvle1@cloud"
+  path "/"
+    smartbranch "/main/alex/main2"

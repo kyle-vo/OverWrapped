@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: d18ec2f63c7bf434786e48bcf383355f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - objectToSpawn: {fileID: 1156464782669290486, guid: a8f6983fba5fb8145abc940cae6a183a, type: 3}
+  - smokeEffect: {fileID: 5229430665708658674, guid: 5f13214953a2e2b43aefedf801efeadc, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
